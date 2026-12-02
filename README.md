@@ -1,21 +1,21 @@
 # ShopMart - E-commerce Catalog with Cart
 
-A small online store built with React. Browse a real product catalog from the
-[DummyJSON](https://dummyjson.com) API, search and filter by category, view
-product details, and manage a shopping cart that survives page reloads.
+A small online store on the DummyJSON product API. Search and filter the catalog, open product details, and keep a cart that survives a page reload.
 
 **Live demo:** https://malakmo7amed309.github.io/shop-app/
 
+![Screenshot](docs/screenshot.png)
+
 ## Features
 
-- Sort by price, rating or name, plus a Saved (wishlist) heart kept in `localStorage`
-- Promo code (`WELCOME10`), shipping rule (free over $50) and a validated demo checkout that stores the last order
 - Product catalog with pagination, powered by the live DummyJSON API
 - Live search across product titles and descriptions
 - Category filtering (beauty, fragrances, furniture, groceries and more)
 - Product details page with images, rating, price and stock info
 - Shopping cart with add, remove and quantity controls
 - Cart totals computed automatically and persisted in `localStorage`
+- Sort by price, rating or name, plus a Saved (wishlist) heart kept in `localStorage`
+- Promo code (`WELCOME10`), shipping rule (free over $50) and a validated demo checkout that stores the last order
 - Loading, error and empty states on every data view
 - Fully responsive layout (desktop grid to single-column mobile)
 
@@ -27,16 +27,6 @@ product details, and manage a shopping cart that survives page reloads.
 - `localStorage` for cart persistence
 - Axios for API requests
 - Plain modern CSS (custom properties, grid, flexbox)
-
-## Screenshots
-
-| Catalog | Product details |
-| --- | --- |
-| ![Catalog](docs/screenshot-home.png) | ![Product details](docs/screenshot-details.png) |
-
-| Cart | Mobile |
-| --- | --- |
-| ![Cart](docs/screenshot-cart.png) | ![Mobile](docs/screenshot-mobile.png) |
 
 ## Run locally
 
